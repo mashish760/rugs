@@ -1,0 +1,3 @@
+*.env
+*newDatabase file.txt
+/node_modules

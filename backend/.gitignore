@@ -1,0 +1,4 @@
+*.env
+*newDatabase file.txt
+/backend_api/node_module
+/node_modules

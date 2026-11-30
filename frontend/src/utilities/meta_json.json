@@ -1,0 +1,110 @@
+{
+  "video_shopping": {
+    "meta_title": "Live Video Shopping – Shop Chikankari in Real Time",
+    "meta_description": "Experience Ada Chikan’s live video shopping. Connect with our experts, explore Chikankari pieces up close, and shop confidently with real-time assistance.",
+    "h1_tag": "Live Video Shopping – Real-Time Style, Real-Time Support",
+    "view": "frontend.staticPage.video_shpping"
+  },
+  "contactus": {
+    "meta_title": "Contact Ada Chikan – We're Here to Help You",
+    "meta_description": "Need help with your order or have a query? Contact Ada Chikan for support, product inquiries, or feedback. We're just a message or call away.",
+    "h1_tag": "Get in Touch with Ada Chikan – We’d Love to Hear From You",
+    "view": "frontend.staticPage.contactus"
+  },
+  "ada_stores": {
+    "meta_title": "Ada Stores | Find a Chikankari Store Near You",
+    "meta_description": "Locate Ada Chikan stores across India. Visit us in Lucknow, Delhi, Kolkata & more to shop authentic handcrafted Chikankari.",
+    "h1_tag": "Our Stores: Explore Ada Chikan Outlets Near You",
+    "view": "frontend.staticPage.ada_stores"
+  },
+  "bakhiya": {
+    "meta_title": "Bakhiya Stitch – Traditional Chikankari Embroidery by Ada",
+    "meta_description": "Explore Bakhiya, a classic shadow work stitch in Lucknowi Chikankari. Learn its elegance and artistry at Ada Chikan.",
+    "h1_tag": "Discover the Timeless Art of Bakhiya Stitch in Chikankari",
+    "view": "frontend.staticPage.raised.bakhiya"
+  },
+  "daraz": {
+    "meta_title": "Daraz Stitch – Patch Join Embroidery in Lucknowi Chikankari",
+    "meta_description": "Daraz involves joining fabric pieces with decorative embroidery. Explore this unique Chikankari method at Ada Chikan.",
+    "h1_tag": "Daraz Stitch – Artistic Patchwork in Chikankari Embroidery",
+    "view": "frontend.staticPage.raised.daraz"
+  },
+  "ghaspatti": {
+    "meta_title": "Ghaspatti Stitch – Handcrafted Lucknowi Chikankari by Ada",
+    "meta_description": "Discover the beauty of Ghaspatti, a floral Chikankari stitch that adds richness to every design. Learn more with Ada.",
+    "h1_tag": "Ghaspatti Stitch – Floral Elegance in Chikankari Embroidery",
+    "view": "frontend.staticPage.raised.ghaspatti"
+  },
+  "hool": {
+    "meta_title": "Hool Stitch – Eyelet Detailing in Chikankari by Ada",
+    "meta_description": "Hool stitch creates eyelet holes that bring dimension to Chikankari embroidery. Discover this delicate art at Ada.",
+    "h1_tag": "Hool Stitch – Eyelet Perfection in Chikankari",
+    "view": "frontend.staticPage.raised.hool"
+  },
+  "jaali": {
+    "meta_title": "Jaali Stitch – Intricate Net Work in Chikankari by Ada",
+    "meta_description": "Jaali stitch creates delicate mesh patterns in Chikankari embroidery. See how this fine artistry enhances every Ada creation.",
+    "h1_tag": "Jaali Stitch – The Intricate Meshwork of Chikankari",
+    "view": "frontend.staticPage.raised.jaali"
+  },
+  "keelkangan": {
+    "meta_title": "Keel Kangan Stitch – Traditional Chikankari Craft at Ada",
+    "meta_description": "Keel Kangan is a fine Chikankari stitch that adds intricate detail and texture. Discover its heritage at Ada Chikan.",
+    "h1_tag": "Keel Kangan – Fine Details in Chikankari Art",
+    "view": "frontend.staticPage.raised.keelkangan"
+  },
+  "murri": {
+    "meta_title": "Murri Stitch – Detailed Chikankari Embroidery by Ada",
+    "meta_description": "Murri is a rice-shaped stitch that forms the heart of floral motifs in Chikankari. Experience this finesse at Ada Chikan.",
+    "h1_tag": "Murri Stitch – Delicate Embroidery for Floral Motifs",
+    "view": "frontend.staticPage.raised.murri"
+  },
+  "pechni": {
+    "meta_title": "Pechni Stitch – Refined Layering in Chikankari at Ada",
+    "meta_description": "Pechni creates a layered effect in Chikankari embroidery. Discover this refined stitch used in Ada’s hand-embroidered pieces.",
+    "h1_tag": "Pechni Stitch – Layered Detailing in Chikankari",
+    "view": "frontend.staticPage.raised.pechni"
+  },
+  "phanda": {
+    "meta_title": "Phanda Stitch – Classic Knot Embroidery in Chikankari",
+    "meta_description": "Phanda stitch forms tiny knots that bring depth and character to Chikankari. Learn more about this hand embroidery at Ada.",
+    "h1_tag": "Phanda Stitch – Knot Detailing in Lucknowi Chikankari",
+    "view": "frontend.staticPage.raised.phanda"
+  },
+  "raised": {
+    "meta_title": "Stitch – Traditional Lucknowi Embroidery by Ada",
+    "meta_description": "Learn about embroidery detailed in Chikankari. Handcrafted artistry at Ada Chikan.",
+    "h1_tag": "Mastery of Reverse Shadow Work",
+    "view": "frontend.staticPage.raised.index"
+  },
+  "tepchi": {
+    "meta_title": "Tepchi Stitch – Simple Yet Elegant Chikankari by Ada",
+    "meta_description": "Tepchi is the foundation stitch in Chikankari, forming fine lines with minimalist charm. Discover it at Ada Chikan.",
+    "h1_tag": "Tepchi Stitch – The Base of Chikankari Elegance",
+    "view": "frontend.staticPage.raised.tepchi"
+  },
+  "ultibakhiya": {
+    "meta_title": "Ulti Bakhiya – Reverse Shadow Work in Chikankari Embroidery",
+    "meta_description": "Ulti Bakhiya adds reverse shadow detailing to Lucknowi Chikankari. Explore its timeless appeal at Ada Chikan.",
+    "h1_tag": "Ulti Bakhiya Stitch – Reverse Shadow Embroidery Technique",
+    "view": "frontend.staticPage.raised.ultibakhiya"
+  },
+  "pagenotfound": {
+    "meta_title": "",
+    "meta_description": "",
+    "h1_tag": "",
+    "view": "frontend.staticPage.pagenotfound"
+  },
+  "adareward": {
+    "meta_title": "Ada Rewards Program | Earn Points & Save",
+    "meta_description": "Join Ada Rewards to earn points on every purchase. Redeem rewards and enjoy exclusive member benefits. Sign up now!",
+    "h1_tag": "Earn, Redeem, Repeat – Your Rewarding Journey Starts Here",
+    "view": "frontend.staticPage.ada_reward"
+  },
+  "rewardPage": {
+    "meta_title": "Ada Rewards – Earn Points & Redeem on Every Purchase",
+    "meta_description": "Browse Ada Chikan’s Color Book – a curated guide to vibrant fabric shades used in our handcrafted Chikankari. Find your perfect hue for every occasion.",
+    "h1_tag": "Color Book: Discover the Shades of Chikankari Elegance",
+    "view": "frontend.staticPage.ada_rewardapp"
+  }
+}

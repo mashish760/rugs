@@ -1,0 +1,14 @@
+{
+  "name": "SM Oriental Rugs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "admin": "npm --prefix admin run start",
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "npm --prefix backend run start",
+    "dev": "concurrently \"npm run admin\" \"npm run frontend\" \"npm run backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

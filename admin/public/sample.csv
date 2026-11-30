@@ -1,0 +1,9 @@
+title,description,meta_title,meta_description,technical_detail,min_purchase_qtn,max_purchase_qtn,detail,status,is_featured,is_trending,category,price,compare_price,is_charge_tax,weight,weight_unit,lenght,lenght_unit,height,height_unit,width,width_unit,sku,hsn_code,quantity,attribute_attribute_id,attribute_attribute_values
+Title 01,Product 01,Meta title 01,Meta description 01,Technical Detail 01,0,6,"Regular price: 1.499,00 DKK
+Sale price: 1.199,20 DKK
+Save 20%
+0 reviews
+Buy with more payment options
+In stock, ready to ship",active,yes,yes,Fans,21000,0,yes,1.05,Kg,8,cm,26,cm,35.5,cm,TrueBuy mart01,1,10,"	Color,Size","Green,Yello,Pink,XL,X,LX"
+Title 02,Product 02,Meta title 02,Meta description 02,Technical Detail 02,0,6,"Regular price: 1.299,00 DKK, Sale price: 1.039,20 DKK, Save 20%. 1 review. In stock, ready to ship.",active,yes,yes,Fans,17000,0,yes,1.02,Kg,7,cm,28,cm,39,cm,TrueBuy mart02,1,10,"	Color,Size","Hunter Dark,null"
+Title 03,Product 03,Meta title 03,Meta description 03,Technical Detail 03,0,6,"Regular price: 999,00 DKK, Sale price: 799,20 DKK. 0 reviews. In stock.",active,yes,yes,Fans,16200,0,yes,1.02,Kg,8,cm,27,cm,37,cm,TrueBuy mart03,1,10,"	Color,Size","Tan,15"""
