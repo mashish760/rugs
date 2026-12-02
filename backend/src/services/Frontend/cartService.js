@@ -12,10 +12,9 @@ const AttributeValueModel = require("../../models/attributeValueModel");
 const WishList = require("../../models/wishListModel");
 
 const { Op } = require("sequelize");
-
 exports.addtoCart = async (reqBody, user_id) => {
   const { platform_id, product_id, varient_id, quantity } = reqBody;
-
+  console.log(platform_id,"?????")
   if (quantity > 0) {
     const productVariant = await ProductVarient.findOne({
       where: {
@@ -196,7 +195,7 @@ exports.addtoCart = async (reqBody, user_id) => {
 exports.viewCart = async (query, user_id, headers) => {
   try {
     const platform_id = query.platform_id;
-
+    
     if (!platform_id && !user_id) {
       return {
         status: false,
@@ -209,7 +208,7 @@ exports.viewCart = async (query, user_id, headers) => {
     const whereCondition = user_id
       ? { user_id }
       : { plat_form_id: platform_id };
-
+    console.log(whereCondition,"???????????????????????")
     const cartItems = await Cart.findAll({
       where: whereCondition,
       include: [

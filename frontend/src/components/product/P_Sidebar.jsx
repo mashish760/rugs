@@ -174,7 +174,7 @@ const P_Sidebar = ({ is_open, onClose, product }) => {
                     url: "api/v1/cart/add",
                     body: {
                         ...u_id_obj,
-                        "platform_id": deviceID,
+                        "platform_id": redux_State?.user?.id,
                         // "user_id": redux_State?.user?.id,
                         product_id: product_details?.id,
                         varient_id,
@@ -327,7 +327,7 @@ const P_Sidebar = ({ is_open, onClose, product }) => {
             url: "api/v1/cart/add",
             body: {
                 ...u_id_obj,
-                "platform_id": deviceID,
+                "platform_id": redux_State?.user?.id,
                 // "user_id": redux_State?.user?.id,
                 product_id: product_details?.id,
                 varient_id: varient_id,

@@ -7,6 +7,7 @@ import { MdAdd, MdRemove } from "react-icons/md";
 import { useAxios, usePostAxios } from "../../apis";
 import { useDispatch, useSelector } from "react-redux";
 import { deviceID, setqty_changed, settotal_cart, settotal_favs } from "../../redux_prog/slices/userSlice";
+
 import { useEffect, useState } from "react";
 import { format_amount, formatINR } from "../../utilities";
 import { toast } from "react-toastify";
@@ -37,8 +38,10 @@ const CartDrawer = ({ onClose, cartItems = [] }) => {
   const [cart_data, setcart_data] = useState({});
 
   const get_cart = () => {
+    
     dispatch(setloading(true));
     const u_id_query = JSON.stringify(redux_State?.user?.id)?.includes('device') ? "?platform_id=" + redux_State?.user?.id : '?user_id=' + redux_State?.user?.id;
+    console.log("???????????????????????????",u_id_query)
     get_axios.refetch('api/v1/cart/view' + u_id_query).then((res) => {
       dispatch(setloading(false));
       if ((res.data?.cart?.length > 0)) {
@@ -65,7 +68,7 @@ const CartDrawer = ({ onClose, cartItems = [] }) => {
       url: "api/v1/cart/add",
       body: {
         ...u_id_obj,
-        "platform_id": deviceID,
+        "platform_id": redux_State?.user?.id,
         product_id: item?.product_id,
         varient_id: item?.variant?.id,
         quantity: qty

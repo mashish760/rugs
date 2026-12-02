@@ -53,6 +53,7 @@ export default function ProductDetail({}) {
   const redux_State_id = useSelector(
     (state) => state?.user_details?.user_detail?.user?.id,
   );
+  const platform_id = redux_State_id || deviceID;
   const searchParams = useSearchParams();
   const search_variant_id = searchParams.get("variant_id");
 
@@ -67,7 +68,7 @@ export default function ProductDetail({}) {
       "api/v1/product/" +
       product_id +
       "?platform_id=" +
-      redux_State_id +
+      platform_id +
       "&varient_id=" +
       search_variant_id,
   });
@@ -235,7 +236,7 @@ export default function ProductDetail({}) {
         .postData({
           url: "api/v1/add-wishlist",
           body: {
-            platform_id: redux_State?.user?.id,
+            platform_id,
             product_id: product_details?.id,
           },
         })
@@ -259,7 +260,7 @@ export default function ProductDetail({}) {
         .postData({
           url: "api/v1/remove-wishlist",
           body: {
-            platform_id: redux_State?.user?.id,
+            platform_id,
             product_id: product_details?.id,
           },
         })
@@ -294,7 +295,7 @@ export default function ProductDetail({}) {
         .postData({
           url: "api/v1/check-cart-qtn",
           body: {
-            platform_id: redux_State_id,
+            platform_id,
             user_id: redux_State_id,
             product_id: product_details?.id,
             varient_id: varient_id,
@@ -336,7 +337,7 @@ export default function ProductDetail({}) {
             url: "api/v1/cart/add",
             body: {
               ...u_id_obj,
-              platform_id: deviceID,
+              platform_id,
               // "user_id": redux_State?.user?.id,
               product_id: product_details?.id,
               varient_id,
@@ -352,7 +353,7 @@ export default function ProductDetail({}) {
                   .postData({
                     url: "api/v1/remove-wishlist",
                     body: {
-                      platform_id: redux_State?.user?.id,
+                      platform_id,
                       product_id: product_details?.id,
                     },
                   })
@@ -421,7 +422,7 @@ export default function ProductDetail({}) {
       .postData({
         url: "api/v1/check-cart-qtn",
         body: {
-          platform_id: deviceID,
+          platform_id,
           user_id: redux_State?.user?.id,
           product_id: product_details?.id,
           varient_id,
@@ -510,7 +511,7 @@ export default function ProductDetail({}) {
         url: "api/v1/cart/add",
         body: {
           ...u_id_obj,
-          platform_id: deviceID,
+          platform_id,
           // "user_id": redux_State?.user?.id,
           product_id: product_details?.id,
           varient_id: varient_id,
@@ -561,7 +562,7 @@ export default function ProductDetail({}) {
           "api/v1/product?category_id=" +
             product_details?.categories[0]?.id +
             "&platform_id=" +
-            redux_State_id,
+            platform_id,
         )
         .then((res) => {
           settrending_prods(res.data.products);
@@ -601,7 +602,7 @@ export default function ProductDetail({}) {
         "api/v1/product/" +
           product_id +
           "?platform_id=" +
-          redux_State_id +
+          platform_id +
           (search_variant_id ? "&varient_id=" + search_variant_id : ""),
       )
       .then((res) => {

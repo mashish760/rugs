@@ -165,7 +165,7 @@ const ProductCard = ({
         url: "api/v1/cart/add",
         body: {
           ...u_id_obj,
-          platform_id: deviceID,
+          platform_id: redux_State?.user?.id,
           // "user_id": redux_State?.user?.id,
           product_id: product?.id || product?.product_id,
           // varient_id,

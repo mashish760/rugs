@@ -122,7 +122,6 @@ export function usePostAxios() {
                             ...headers,
                         },
                     });
-                    console.log(response)
                 if (response.data.status) {
                     setData(response.data);
                     setError(null);

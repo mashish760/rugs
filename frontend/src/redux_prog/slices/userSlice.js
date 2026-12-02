@@ -43,9 +43,9 @@ function getSimpleFingerprint() {
 
 // const randomString = Math.random().toString(20).substring(2, 14) + Math.random().toString(20).substring(2, 14);
 
-// export const deviceID = `device-${userAgent}-${platform}`;
+//export const deviceID = `device-${userAgent}-${platform}`;
 export const deviceID = `device-${getSimpleFingerprint()}`;
-
+console.log(deviceID,"???????????????")
 const userSlice = createSlice({
   name: 'users',
   initialState: {

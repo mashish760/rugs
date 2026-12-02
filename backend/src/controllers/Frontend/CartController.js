@@ -6,6 +6,7 @@ exports.addtoCart = async (req, res, next) => {
         const user_id = req.id || null;
 
         const cart = await cartService.addtoCart(req.body, user_id);
+        
         if (cart.status) {
             return response(
                 res,
